@@ -8,6 +8,7 @@ redirect_from:
 ---
 
  - Postdoctroal Researcher at [Machine Learning & Systems Laboratory](https://mls.ist.osaka-u.ac.jp/en/member.html), [Graduate School of Information Science and Technology](https://www.ist.osaka-u.ac.jp/english/) supervised by Prof. [Yoshinobu Kawahara](https://mls.ist.osaka-u.ac.jp/en/~kawahara/).
+ - I received my Doctor degree of Engineering, supervised by Prof. [Xiaoyang Tan](https://parnec.nuaa.edu.cn/xtan/), at Nanjing University of Aeronautics and Astronautics in 2026.9.
 
 News
 ======
